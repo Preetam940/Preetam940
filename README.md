@@ -9,7 +9,9 @@
 
 - Banking Management System (Python + Tkinter)
   
-- Portfolio Website (Html, Css + Django)
+- Automated File Organizer (Python)
+
+- Task Manager (Html + Css + Django) 
 
 📫 Contact:
 Email: preetampatel940@gmail.com
