@@ -1,18 +1,13 @@
 # Hi, I'm Preetam Patel 👋
 
-🎓 CSE Student
-💻 Learning DSA, JavaScript,Django
+
+💻 MERN Stack developer 
 
 🚀 Interested in Software Development
 
 📌 Projects:
-
-- Banking Management System (Python + Tkinter)
-  
-- Automated File Organizer (Python)
-
-- Task Manager (Html + Css + Django) 
-
+ -  E-commerce website 
+ 
 📫 Contact:
 Email: preetampatel940@gmail.com
 
